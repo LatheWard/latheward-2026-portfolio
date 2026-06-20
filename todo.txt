@@ -1,3 +1,5 @@
 2026-06-15 Ensure height is regulated when looking at various experience
 2026-06-15 Add animation from motion for navigating experience
-2026-06-15 Replace the image of Freeman with my headshot (or a model animation with three.js)
+x 2026-06-20 2026-06-15 Replace the image of Freeman with my headshot (or a model animation with three.js)
+2026-06-20 Replace light blue with glass morphism from css
+x 2026-06-20 2026-06-20 Reformat containers
